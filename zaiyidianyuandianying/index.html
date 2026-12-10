@@ -1,0 +1,918 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>伊甸园电影天堂_高清影视资源推荐_在线观影指南</title>
+<meta name="description" content="伊甸园电影天堂官方品牌站，提供高清影视资源推荐、经典影片解析与观影指南，涵盖电影、剧集、纪录片等多类型内容，帮你高效找到值得一看的好作品。">
+<meta name="keywords" content="伊甸园电影天堂,高清影视资源,在线观影指南,电影推荐,影视解析">
+<meta name="author" content="伊甸园电影天堂">
+<meta property="og:title" content="伊甸园电影天堂_高清影视资源推荐_在线观影指南">
+<meta property="og:description" content="伊甸园电影天堂品牌站，提供高清影视资源推荐、经典影片解析与观影指南。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%231a3a5c'/%3E%3Cpath d='M30 28h40v10H30zm0 17h40v10H30zm0 17h26v10H30z' fill='%23f2c14e'/%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#1a3a5c;
+  --brand-2:#2a5f8f;
+  --accent:#f2c14e;
+  --accent-2:#e08a3c;
+  --ink:#16222e;
+  --ink-2:#41586e;
+  --line:#dfe7ef;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(22,34,46,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent-2)}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,3.6vw,2.6rem)}
+h2{font-size:clamp(1.3rem,2.6vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* header */
+header.site-head{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.1rem;color:var(--brand);flex-shrink:0}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;flex-shrink:0;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:var(--accent);display:grid;place-items:center;font-size:1rem;font-weight:900;
+}
+nav.main-nav{margin-left:auto}
+nav.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+nav.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;
+  color:var(--ink-2);font-size:.94rem;font-weight:600;transition:.2s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:#e8f0f9;color:var(--brand)}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand);color:#fff;border:0;
+  width:44px;height:44px;border-radius:11px;font-size:1.25rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1200px 420px at 85% -10%,rgba(242,193,78,.28),transparent 60%),
+    linear-gradient(150deg,#173453 0%,#1a3a5c 45%,#22527c 100%);
+  color:#eaf2fa;
+  padding:clamp(2.2rem,6vw,4.4rem) 0;
+  overflow:hidden;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero .tagline{
+  display:inline-block;background:rgba(242,193,78,.16);color:var(--accent);
+  border:1px solid rgba(242,193,78,.45);padding:.25rem .85rem;border-radius:99px;
+  font-size:.82rem;letter-spacing:.08em;margin-bottom:1rem;
+}
+.hero h1{color:#fff}
+.hero h1 em{color:var(--accent);font-style:normal}
+.hero p.lead{color:#c7d8e8;font-size:clamp(.95rem,1.6vw,1.08rem);max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.7rem 1.35rem;border-radius:11px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#2a2208}
+.btn-primary:hover{background:#ffd370;color:#2a2208;transform:translateY(-1px)}
+.btn-ghost{background:transparent;color:#eaf2fa;border-color:rgba(234,242,250,.45)}
+.btn-ghost:hover{background:rgba(234,242,250,.12);color:#fff}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;padding-top:1.4rem;border-top:1px solid rgba(234,242,250,.18)}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--accent);line-height:1.2}
+.hero-stats span{font-size:.82rem;color:#a9c2d8}
+.hero-poster{position:relative;border-radius:18px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.4)}
+.hero-poster img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-poster figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.9rem 1rem;
+  background:linear-gradient(transparent,rgba(10,22,35,.92));
+  font-size:.85rem;color:#d7e5f2;
+}
+
+/* section basics */
+section{padding:clamp(2.4rem,5.5vw,4rem) 0}
+.sec-head{max-width:62ch;margin-bottom:2rem}
+.sec-head .kicker{
+  color:var(--accent-2);font-weight:800;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;
+}
+.sec-head p{color:var(--ink-2)}
+.alt-bg{background:#fff;border-block:1px solid var(--line)}
+
+/* showcase grid */
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 16px 40px rgba(22,34,46,.14);border-color:#c6d7e8}
+.card-img{position:relative;overflow:hidden;background:#e9eff6}
+.card-img img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .45s ease}
+.card:hover .card-img img{transform:scale(1.045)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(26,58,92,.9);color:var(--accent);
+  font-size:.72rem;font-weight:700;padding:.18rem .6rem;border-radius:99px;letter-spacing:.04em;
+}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem}
+.card-body p{font-size:.9rem;color:var(--ink-2);margin:0}
+.card-meta{margin-top:auto;display:flex;align-items:center;gap:.7rem;padding-top:.7rem;font-size:.82rem;color:#7a8ca0}
+
+/* filter tools */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);
+  padding:.4rem 1rem;border-radius:99px;font-size:.88rem;font-weight:600;cursor:pointer;transition:.18s;
+  font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active,.chip:focus-visible{background:var(--brand);border-color:var(--brand);color:#fff;outline:none}
+.search-wrap{position:relative;margin-left:auto;min-width:230px;flex:1;max-width:340px}
+.search-wrap input{
+  width:100%;padding:.55rem .9rem .55rem 2.3rem;border-radius:99px;border:1px solid var(--line);
+  font-size:.9rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.search-wrap input:focus{outline:2px solid var(--brand-2);outline-offset:1px;border-color:transparent}
+.search-wrap::before{
+  content:"⌕";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);
+  color:#8ba0b5;font-size:1.1rem;pointer-events:none;
+}
+.empty-tip{
+  display:none;padding:2rem 1rem;text-align:center;color:var(--ink-2);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+.empty-tip.show{display:block}
+
+/* guide / list */
+.guide-grid{display:grid;grid-template-columns:1.6fr 1fr;gap:clamp(1.4rem,3.5vw,2.6rem)}
+.article-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.35rem;margin-bottom:1rem;box-shadow:var(--shadow);transition:.2s;
+}
+.article-item:hover{border-color:#bcd0e2}
+.article-item h3{margin-bottom:.35rem}
+.article-item .meta{font-size:.8rem;color:#7a8ca0;margin-bottom:.5rem}
+.article-item p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.side-card{
+  background:linear-gradient(160deg,#1a3a5c,#22527c);color:#e6f0f9;
+  border-radius:var(--radius);padding:1.4rem 1.4rem 1.6rem;margin-bottom:1rem;
+}
+.side-card h3{color:var(--accent)}
+.side-card ol{padding-left:1.1rem;margin:0;font-size:.92rem;color:#c8dae9}
+.side-card ol li{margin-bottom:.55rem}
+.side-note{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.35rem}
+.side-note h3{font-size:1rem}
+.side-note ul{padding-left:1.1rem;margin:0;font-size:.9rem;color:var(--ink-2)}
+.side-note li{margin-bottom:.45rem}
+
+/* data band */
+.band{background:linear-gradient(120deg,#15304a,#1a3a5c 60%,#2a5f8f);color:#e9f2fa;border-radius:0}
+.band .container{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1.6rem;text-align:center}
+.band b{display:block;font-size:clamp(1.7rem,3.4vw,2.4rem);color:var(--accent);line-height:1.2}
+.band span{font-size:.88rem;color:#b6cde0}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  padding:1rem 1.2rem;background:none;border:0;cursor:pointer;
+  font-size:1rem;font-weight:700;color:var(--ink);text-align:left;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand-2)}
+.faq-q .ic{color:var(--accent-2);transition:transform .25s;font-size:1.2rem;flex-shrink:0}
+.faq-item.open .faq-q .ic{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.2rem 1.1rem;margin:0;font-size:.93rem;color:var(--ink-2)}
+
+/* interaction: vote & fav */
+.engage{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1rem}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:.35rem;background:#fff;border:1px solid var(--line);
+  border-radius:99px;padding:.4rem .95rem;font-size:.85rem;font-weight:700;color:var(--ink-2);
+  cursor:pointer;transition:.18s;font-family:inherit;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini-btn.on{background:var(--accent);border-color:var(--accent);color:#2a2208}
+.mini-btn:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+
+/* footer */
+footer.site-foot{background:#0f2335;color:#a9c2d8;padding:clamp(2.2rem,4.5vw,3.4rem) 0 1.4rem;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.3fr;gap:2rem;margin-bottom:2rem}
+.foot-grid h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.foot-grid ul{list-style:none;padding:0;margin:0}
+.foot-grid li{margin-bottom:.45rem}
+footer a{color:#a9c2d8}
+footer a:hover{color:var(--accent)}
+.foot-brand p{max-width:30ch;color:#8fa9bf}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#7e98ae}
+
+/* back to top */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:var(--accent);font-size:1.15rem;font-weight:900;
+  box-shadow:0 8px 22px rgba(15,35,53,.35);
+  opacity:0;visibility:hidden;transform:translateY(12px);transition:.25s;
+}
+#toTop.show{opacity:1;visibility:visible;transform:none}
+#toTop:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);z-index:90;
+  background:#16222e;color:#fff;padding:.7rem 1.3rem;border-radius:99px;font-size:.88rem;
+  box-shadow:0 10px 30px rgba(0,0,0,.3);opacity:0;visibility:hidden;transition:.25s;pointer-events:none;
+}
+#toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-poster{order:-1;max-width:540px}
+  .guide-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  nav.main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem .8rem 1rem;
+    box-shadow:0 14px 30px rgba(22,34,46,.12);
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:.15rem}
+  nav.main-nav a{padding:.7rem .8rem;font-size:1rem}
+  .head-inner{position:relative;flex-wrap:wrap}
+  .search-wrap{margin-left:0;max-width:none;flex-basis:100%;order:3}
+  .hero-stats{gap:1.1rem}
+  .grid-cards{grid-template-columns:1fr}
+  .band .container{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (max-width:420px){
+  .band .container{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%;justify-content:center}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="container head-inner">
+    <a class="logo" href="#top" aria-label="伊甸园电影天堂 首页">
+      <span class="mark" aria-hidden="true">伊</span>
+      <span>伊甸园电影天堂</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#selection">精选片单</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#library">资源专题</a></li>
+        <li><a href="#voices">影迷声音</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="tagline">高清影视 · 精选推荐 · 观影指南</span>
+        <h1 id="heroTitle">在<em>伊甸园电影天堂</em>，找到值得反复回看的那部电影</h1>
+        <p class="lead">伊甸园电影天堂专注于高清影视资源的整理与推荐，用清晰的分类、专业的影片解析和真实的观后感，帮你在海量片库中少走弯路，把有限的夜晚交给真正的好作品。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#selection">浏览精选片单</a>
+          <a class="btn btn-ghost" href="#guide">阅读观影指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>3200+</b><span>整理的影片条目</span></div>
+          <div><b>48</b><span>主题片单专题</span></div>
+          <div><b>16 类</b><span>细分影片类型</span></div>
+          <div><b>每周</b><span>片单更新频率</span></div>
+        </div>
+      </div>
+      <figure class="hero-poster">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="影院银幕与座椅，伊甸园电影天堂精选观影场景" width="900" height="675" loading="eager">
+        <figcaption>从银幕亮起到字幕落下，每一次观影都值得被认真对待。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- SELECTION -->
+  <section id="selection" aria-labelledby="selectionTitle">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="kicker">Selection</span>
+        <h2 id="selectionTitle">伊甸园电影天堂本周精选片单</h2>
+        <p>我们从剧情、视听、情绪三个维度筛选出近期最值得一看的作品。输入关键词即可即时筛选片单，点击类型标签可快速切换专题。</p>
+      </div>
+
+      <div class="toolbar reveal" role="group" aria-label="片单筛选工具">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="剧情">剧情</button>
+        <button class="chip" data-cat="悬疑">悬疑</button>
+        <button class="chip" data-cat="科幻">科幻</button>
+        <button class="chip" data-cat="纪录">纪录</button>
+        <div class="search-wrap">
+          <label class="sr-only" for="filmSearch">搜索片单</label>
+          <input id="filmSearch" type="search" placeholder="搜索片名、导演或关键词…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid-cards" id="filmGrid">
+        <article class="card reveal" data-cat="剧情" data-text="雾港来信 剧情 林知遥 手写信 城市 回忆">
+          <div class="card-img"><span class="badge">剧情</span>
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=640&q=65" alt="雾港来信剧照氛围：夜色中的港口与灯光" loading="lazy" width="640" height="400">
+          </div>
+          <div class="card-body">
+            <h3>雾港来信</h3>
+            <p>一封迟到十二年的手写信，把三个陌生人重新拉回同一座港口小城。</p>
+            <div class="card-meta"><span>剧情 / 98 分钟</span><span>·</span><span>编辑推荐</span></div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="悬疑" data-text="第七个房间 悬疑 周予安 密室 推理 反转">
+          <div class="card-img"><span class="badge">悬疑</span>
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=640&q=65" alt="第七个房间剧照氛围：暗色走廊与微弱光线" loading="lazy" width="640" height="400">
+          </div>
+          <div class="card-body">
+            <h3>第七个房间</h3>
+            <p>六个互不相识的人被困在同一栋楼里，唯一空着的房间藏着答案。</p>
+            <div class="card-meta"><span>悬疑 / 112 分钟</span><span>·</span><span>高分解读</span></div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="科幻" data-text="静海计划 科幻 陈默 太空 孤独 未来">
+          <div class="card-img"><span class="badge">科幻</span>
+            <img src="https://images.unsplash.com/photo-1446776877081-d282a0f896e2?auto=format&fit=crop&w=640&q=65" alt="静海计划剧照氛围：深空与星球轨道" loading="lazy" width="640" height="400">
+          </div>
+          <div class="card-body">
+            <h3>静海计划</h3>
+            <p>孤独的轨道维护员在报废空间站里，收到了一段来自未来的语音。</p>
+            <div class="card-meta"><span>科幻 / 126 分钟</span><span>·</span><span>视觉盛宴</span></div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="纪录" data-text="山海之间 纪录 纪录片 自然 影像 生活">
+          <div class="card-img"><span class="badge">纪录</span>
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=640&q=65" alt="山海之间纪录片刻画的山脊与云海" loading="lazy" width="640" height="400">
+          </div>
+          <div class="card-body">
+            <h3>山海之间</h3>
+            <p>跟随三位守山人的脚步，看四季如何在山脊线上缓慢推移。</p>
+            <div class="card-meta"><span>纪录 / 6 集</span><span>·</span><span>治愈系</span></div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="剧情" data-text="长夜将尽 剧情 苏黎 家庭 和解 小城">
+          <div class="card-img"><span class="badge">剧情</span>
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=640&q=65" alt="长夜将尽剧照氛围：放映厅中的光影" loading="lazy" width="640" height="400">
+          </div>
+          <div class="card-body">
+            <h3>长夜将尽</h3>
+            <p>一间老影院的最后一夜，放映员与女儿完成了迟到多年的对话。</p>
+            <div class="card-meta"><span>剧情 / 104 分钟</span><span>·</span><span>口碑佳作</span></div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="悬疑" data-text="无声证词 悬疑 沈迦 法庭 心理 罪案">
+          <div class="card-img"><span class="badge">悬疑</span>
+            <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=640&q=65" alt="无声证词剧照氛围：昏暗房间中的灯光与剪影" loading="lazy" width="640" height="400">
+          </div>
+          <div class="card-body">
+            <h3>无声证词</h3>
+            <p>一名听力受损的目击者，用记忆里的光与影还原了整个夜晚。</p>
+            <div class="card-meta"><span>悬疑 / 118 分钟</span><span>·</span><span>烧脑推荐</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的影片，换个关键词或切换类型试试。</p>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" class="alt-bg" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="kicker">Guide</span>
+        <h2 id="guideTitle">伊甸园电影天堂观影指南与影片解析</h2>
+        <p>好电影不只看情节，也看它如何被讲述。这里收录了编辑团队整理的影片解析、类型观察与选片方法，帮助你把观影时间用在更值得的作品上。</p>
+      </div>
+
+      <div class="guide-grid">
+        <div>
+          <article class="article-item reveal">
+            <h3>类型片入门的三个判断标准</h3>
+            <div class="meta">观影指南 · 约 6 分钟阅读</div>
+            <p>面对一部陌生的类型片，先看它的开场十分钟是否完成了世界观与经济设定；再看主角的目标是否具体；最后看冲突是否在第二幕真正升级。这三条判断标准，能帮你在伊甸园电影天堂的片单里快速锁定值得投入两小时的作品。</p>
+          </article>
+          <article class="article-item reveal">
+            <h3>为什么高分影片常有一个安静的段落</h3>
+            <div class="meta">影片解析 · 约 8 分钟阅读</div>
+            <p>优秀的影片往往在情绪最紧绷处留出一段近乎无声的留白，让观众把前面积累的信息自行消化。这种节奏处理在悬疑与剧情片中尤为常见，也让作品在二刷时呈现出完全不同的观感。整理片单时，我们会优先标注这类耐看的作品。</p>
+          </article>
+          <article class="article-item reveal">
+            <h3>纪录片的价值在于「不急着下结论」</h3>
+            <div class="meta">类型观察 · 约 7 分钟阅读</div>
+            <p>与剧情片不同，纪录片的镜头常常保持克制，把判断权交还给观众。在伊甸园电影天堂的纪录专题中，我们更关注影像的耐心程度、被拍摄者的真实状态，以及作品是否愿意呈现复杂性，而不是急于提供一个漂亮的答案。</p>
+          </article>
+          <article class="article-item reveal">
+            <h3>建立自己的片单：从标签到节奏</h3>
+            <div class="meta">选片方法 · 约 5 分钟阅读</div>
+            <p>把想看、看懂、想重看分成三档，是许多影迷长期使用的方法。先按类型标签与关键词建立候选池，再依据当晚的精力挑选节奏合适的作品，最后把重看次数写进笔记。片单不是收藏量的比拼，而是你和作品之间关系的记录。</p>
+          </article>
+        </div>
+
+        <aside>
+          <div class="side-card reveal">
+            <h3>本周热度榜</h3>
+            <ol>
+              <li>第七个房间 —— 悬疑反转结构年度代表</li>
+              <li>静海计划 —— 深空孤独感的克制表达</li>
+              <li>雾港来信 —— 城市记忆与手写信的温度</li>
+              <li>山海之间 —— 慢节奏自然纪录的范本</li>
+              <li>长夜将尽 —— 老影院与家庭和解</li>
+            </ol>
+          </div>
+          <div class="side-note reveal">
+            <h3>编辑筛选原则</h3>
+            <ul>
+              <li>优先收录叙事完整的作品，不为高概念牺牲节奏。</li>
+              <li>标注清晰的语言、时长与类型信息，方便挑选。</li>
+              <li>解析内容基于作品本身，不夸大也不剧透关键反转。</li>
+              <li>每部推荐都附一句「适合什么状态下观看」。</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- BAND -->
+  <section class="band" aria-label="平台数据概览">
+    <div class="container">
+      <div><b>3200+</b><span>累计整理影片条目</span></div>
+      <div><b>48</b><span>主题片单与专题</span></div>
+      <div><b>240</b><span>篇原创影片解析</span></div>
+      <div><b>7 年</b><span>持续做观影推荐</span></div>
+    </div>
+  </section>
+
+  <!-- LIBRARY -->
+  <section id="library" aria-labelledby="libraryTitle">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="kicker">Library</span>
+        <h2 id="libraryTitle">伊甸园电影天堂资源专题与片库导航</h2>
+        <p>按题材与观看场景整理的主题专题，帮助你在不同心情下快速找到合适的入口。每个专题都配有观看顺序建议与延伸片目。</p>
+      </div>
+
+      <div class="grid-cards">
+        <article class="card reveal">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=640&q=65" alt="深夜独处专题：夜间的城市灯光与窗景" loading="lazy" width="640" height="400">
+          </div>
+          <div class="card-body">
+            <h3>深夜独处专题</h3>
+            <p>适合一个人看完的安静作品，节奏舒缓，情绪有出口。共收录 24 部，含 6 部纪录片。</p>
+            <div class="engage">
+              <button class="mini-btn like-btn" aria-pressed="false">♡ <span class="like-num">386</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=640&q=65" alt="周末家庭观影专题：家庭客厅与电视屏幕" loading="lazy" width="640" height="400">
+          </div>
+          <div class="card-body">
+            <h3>周末家庭观影</h3>
+            <p>时长适中、情节易跟随的作品，适合与家人一起观看，附年龄适配提示。</p>
+            <div class="engage">
+              <button class="mini-btn like-btn" aria-pressed="false">♡ <span class="like-num">274</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1446776877081-d282a0f896e2?auto=format&fit=crop&w=640&q=65" alt="科幻与未来主题：星空与宇宙景象" loading="lazy" width="640" height="400">
+          </div>
+          <div class="card-body">
+            <h3>科幻与未来叙事</h3>
+            <p>从硬科幻到软科幻，梳理近十年的代表作品与设定脉络，便于按兴趣深入。</p>
+            <div class="engage">
+              <button class="mini-btn like-btn" aria-pressed="false">♡ <span class="like-num">512</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=640&q=65" alt="自然纪录专题：山峦与云海" loading="lazy" width="640" height="400">
+          </div>
+          <div class="card-body">
+            <h3>自然与人文纪录</h3>
+            <p>关注土地、气候与人的关系，附拍摄地与背景资料，适合延伸阅读。</p>
+            <div class="engage">
+              <button class="mini-btn like-btn" aria-pressed="false">♡ <span class="like-num">198</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- VOICES -->
+  <section id="voices" class="alt-bg" aria-labelledby="voicesTitle">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="kicker">Voices</span>
+        <h2 id="voicesTitle">影迷在伊甸园电影天堂的真实声音</h2>
+        <p>来自观影社区的短评摘录，记录作品被看见、被讨论的瞬间。点击展开可查看更多评论。</p>
+      </div>
+
+      <div class="guide-grid">
+        <div>
+          <article class="article-item reveal">
+            <h3>「看完《第七个房间》，我把第一幕重看了一遍。」</h3>
+            <div class="meta">影迷 阿岚 · 悬疑专题</div>
+            <p>它的反转不是靠信息差，而是靠人物动机重排。第二次看，所有看似多余的对话都变得有用，这种结构上的诚实很难得。</p>
+            <button class="mini-btn cmt-btn" data-target="c1" aria-expanded="false">展开 3 条评论</button>
+            <div class="faq-a" id="c1">
+              <p>「同感，尤其是电梯那场戏，第一遍只觉得紧张。」<br>「配乐克制得很舒服，情绪全靠演员。」<br>「已加入重看片单，谢谢推荐。」</p>
+            </div>
+          </article>
+          <article class="article-item reveal">
+            <h3>「《山海之间》是我今年最好的睡前节目。」</h3>
+            <div class="meta">影迷 小舟 · 纪录专题</div>
+            <p>没有煽情的旁白，也没有刻意的戏剧冲突。镜头只是耐心地等待光线变化，看完之后睡得特别安稳。</p>
+            <button class="mini-btn cmt-btn" data-target="c2" aria-expanded="false">展开 2 条评论</button>
+            <div class="faq-a" id="c2">
+              <p>「第二集的转场处理得很美。」<br>「适合周末午后，配一杯茶刚刚好。」</p>
+            </div>
+          </article>
+        </div>
+        <aside>
+          <div class="side-note reveal">
+            <h3>参与讨论</h3>
+            <p style="font-size:.92rem;color:var(--ink-2)">喜欢某个专题？点击卡片上的收藏按钮，或复制当前页面链接分享给同样爱看电影的朋友。</p>
+            <div class="engage">
+              <button class="mini-btn" id="copyLink">🔗 复制链接</button>
+              <button class="mini-btn" id="shareBtn">↗ 分享页面</button>
+            </div>
+          </div>
+          <div class="side-card reveal">
+            <h3>社区公约</h3>
+            <ol>
+              <li>评论聚焦作品本身，尊重不同观看感受。</li>
+              <li>避免剧透关键反转，必要时请标注提醒。</li>
+              <li>不发布与影片无关的推广内容。</li>
+            </ol>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于伊甸园电影天堂的常见问题</h2>
+        <p>整理访客最常提出的问题，帮助你更快了解本站的内容组织方式与使用方式。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">伊甸园电影天堂主要提供什么内容？<span class="ic" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>本站以高清影视资源的推荐与整理为核心，包含精选片单、影片解析、类型专题与观影指南。页面侧重信息组织与观看建议，帮助访客在更短时间内找到符合当下状态的作品。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">片单会定期更新吗？<span class="ic" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>精选片单每周更新一次，主题专题按月调整。编辑团队会根据近期讨论度、口碑与观看完成度补充或替换条目，旧片单仍可在专题页查阅。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">影片解析会包含剧透吗？<span class="ic" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>解析内容尽量避免直接披露关键反转，涉及重要情节时会提前标注提醒。若你尚未观看，建议先阅读片单中的简短介绍，再决定是否进入深度解析。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何快速找到想看的类型？<span class="ic" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>在精选片单区域使用类型标签切换，或在搜索框输入片名、导演、关键词进行即时筛选。搜索支持模糊匹配，输入两三个字即可看到结果。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以把喜欢的专题分享出去吗？<span class="ic" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以。每个卡片都提供收藏按钮，页面底部也有复制链接与分享入口。复制成功后会显示提示，方便你粘贴到聊天或社交平台。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h3>伊甸园电影天堂</h3>
+        <p>一个把好电影讲清楚的品牌站点，用片单、解析与指南，陪你把每个观影夜晚安排得更有质感。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#selection">精选片单</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#library">资源专题</a></li>
+          <li><a href="#voices">影迷声音</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门关键词</h3>
+        <ul>
+          <li><a href="#selection">高清影视推荐</a></li>
+          <li><a href="#guide">影片解析</a></li>
+          <li><a href="#library">悬疑片单</a></li>
+          <li><a href="#library">科幻专题</a></li>
+          <li><a href="#library">纪录专题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>内容合作：hello@edenfilm.example</li>
+          <li>反馈建议：feedback@edenfilm.example</li>
+          <li>工作时间：周一至周五 10:00–18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 伊甸园电影天堂 · 保留所有权利</span>
+      <span>本站内容为影视推荐与观影指南，图片来自公开图库，仅作氛围示意。</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"伊甸园电影天堂",
+  "url":"https://www.edenfilm.example/",
+  "description":"伊甸园电影天堂提供高清影视资源推荐、经典影片解析与观影指南，涵盖电影、剧集、纪录片等多类型内容。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"伊甸园电影天堂"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.edenfilm.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* filter + search */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#filmGrid .card'));
+  var searchInput = document.getElementById('filmSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = activeCat === 'all' || card.getAttribute('data-cat') === activeCat;
+      var text = (card.getAttribute('data-text') + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var ok = catOk && qOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.classList.toggle('show', shown === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 120);
+  });
+
+  /* like buttons */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      numEl.textContent = on ? n + 1 : n - 1;
+      btn.firstChild.textContent = on ? '♥ ' : '♡ ';
+      toast(on ? '已加入喜欢' : '已取消喜欢');
+    });
+  });
+
+  /* favorite buttons */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on ? '已收藏该专题' : '已取消收藏');
+    });
+  });
+
+  /* comment expand */
+  document.querySelectorAll('.cmt-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var target = document.getElementById(btn.getAttribute('data-target'));
+      var open = target.style.maxHeight && target.style.maxHeight !== '0px';
+      if(open){
+        target.style.maxHeight = '0px';
+        btn.setAttribute('aria-expanded','false');
+        btn.textContent = btn.textContent.replace('收起','展开');
+      }else{
+        target.style.maxHeight = target.scrollHeight + 40 + 'px';
+        btn.setAttribute('aria-expanded','true');
+        btn.textContent = btn.textContent.replace('展开','收起');
+      }
+    });
+  });
+
+  /* copy link */
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var link = window.location.href;
+    function done(){
+      copyBtn.classList.add('on');
+      copyBtn.textContent = '✓ 已复制';
+      toast('页面链接已复制');
+      setTimeout(function(){
+        copyBtn.classList.remove('on');
+        copyBtn.innerHTML = '🔗 复制链接';
+      }, 1800);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(done, function(){ legacyCopy(link, done); });
+    }else{
+      legacyCopy(link, done);
+    }
+  });
+  function legacyCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); cb(); }catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* share */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var data = { title: document.title, text: '伊甸园电影天堂 · 高清影视资源推荐与观影指南', url: window.location.href };
+    if(navigator.share){
+      navigator.share(data).then(function(){ toast('已打开分享'); }, function(){});
+    }else{
+      toast('可复制链接后分享给朋友');
+    }
+  });
+
+  /* faq accordion */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var ans = q.nextElementSibling;
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = '0px';
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        ans.style.maxHeight = ans.scrollHeight + 30 + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  var onScroll = function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* reveal on scroll */
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  }else{
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+  }
+
+  applyFilter();
+  onScroll();
+})();
+</script>
+</body>
+</html>
